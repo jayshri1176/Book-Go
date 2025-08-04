@@ -1,0 +1,36 @@
+/* App Container */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  width: 220px;
+  background-color: #fff;
+  border-right: 1px solid #ddd;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  padding-top: 60px;
+  z-index: 1000;
+}
+
+/* Main Content Area */
+.main-content {
+  margin-left: 220px;
+  padding: 30px;
+  flex-grow: 1;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Optional Scroll Fix */
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}

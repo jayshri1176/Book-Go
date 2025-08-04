@@ -1,0 +1,54 @@
+.explore-page {
+  padding: 40px 60px;
+  background: linear-gradient(to right, #f0f4f8, #e2ebf0);
+  min-height: 100vh;
+}
+
+.explore-heading {
+  font-size: 42px;
+  font-weight: 700;
+  text-align: center;
+  color: #333;
+  margin-bottom: 50px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.explore-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.explore-card:hover {
+  transform: scale(1.05);
+}
+
+.explore-image {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.explore-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+}
+
+.explore-title {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.4);
+}
